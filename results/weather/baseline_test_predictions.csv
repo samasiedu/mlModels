@@ -1,0 +1,16 @@
+row,measured,predicted
+8,Sunny,Snow
+14,Rain,Snow
+83,Snow,Snow
+50,Sunny,Snow
+88,Rain,Rain
+99,Rain,Snow
+18,Sunny,Snow
+55,Snow,Rain
+87,Snow,Sunny
+53,Snow,Snow
+21,Rain,Rain
+36,Sunny,Rain
+33,Rain,Rain
+97,Snow,Rain
+48,Sunny,Snow

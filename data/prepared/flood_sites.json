@@ -1,0 +1,11 @@
+{
+  "name": "flood_sites",
+  "task": "classification",
+  "target": "flooded",
+  "features": [
+    "distance_to_water_m",
+    "relative_elevation_m"
+  ],
+  "group": null,
+  "note": ""
+}

@@ -1,0 +1,11 @@
+{
+  "name": "weather",
+  "task": "classification",
+  "target": "Weather",
+  "features": [
+    "Temperature_C",
+    "Humidity_pct"
+  ],
+  "group": null,
+  "note": ""
+}

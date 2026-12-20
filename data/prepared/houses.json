@@ -1,0 +1,19 @@
+{
+  "name": "houses",
+  "task": "regression",
+  "target": "price_usd",
+  "features": [
+    "sqft",
+    "bedrooms",
+    "bathrooms",
+    "lot_size_sqm",
+    "age_years",
+    "distance_to_city_km",
+    "school_quality_1to10",
+    "crime_rate_per_1000",
+    "has_garage",
+    "renovated_recently"
+  ],
+  "group": null,
+  "note": ""
+}
