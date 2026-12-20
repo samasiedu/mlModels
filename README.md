@@ -1,15 +1,15 @@
 # Machine Learning for Engineering Applications
 
-Cleaned and documented Jupyter notebooks from the CEE 902 in-class exercises. Each notebook implements one supervised learning method, with the mathematics stated alongside the code and the results interpreted at the end.
+Cleaned and documented Jupyter notebooks. Each notebook implements one supervised learning method, with the mathematics stated alongside the code and the results interpreted at the end.
 
 **Author:** Samuel Asiedu
 
 This repository has two parts:
 
-- **In-class exercise notebooks** (repository root): one method per notebook, written from scratch.
+- **notebooks** (repository root): one method per notebook, written from scratch.
 - **Reusable model workflow** (`regression/`, `classification/`, `clustering/`): the same model notebooks run on any prepared dataset.
 
-# Part 1: In-class exercise notebooks
+# Part 1:notebooks
 
 ### Notebooks
 
